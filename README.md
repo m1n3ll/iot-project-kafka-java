@@ -1,36 +1,3 @@
-# CoolWatch – IoT Kafka (Java)
-
-Mini-projet Technologies du Middleware – Université Blida 1  
-Port Java pur du projet Python original.  
-Pas de framework (pas de Spring) : uniquement **kafka-clients**, **Jackson** et **SQLite JDBC**.
-
----
-
-## Structure du projet
-
-```
-iot-kafka-java/
-├── pom.xml
-├── docker-compose.yml
-└── src/main/java/com/coolwatch/
-    ├── SensorProducer.java   ← port de sensor_producer.py
-    └── SensorConsumer.java   ← port de sensor_consumer.py
-```
-
----
-
-## Prérequis
-
-| Outil       | Version minimale |
-|-------------|-----------------|
-| Java        | 21              |
-| Maven       | 3.9             |
-| Docker      | 24              |
-
----
-
-## Lancer le projet
-
 ### 1 – Démarrer Kafka
 
 ```bash

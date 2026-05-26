@@ -1,68 +1,638 @@
 {
   "temperature" : [ {
-    "time" : "2026-05-24T21:10:06.944076300Z",
+    "time" : "2026-05-25T09:41:03.730360800Z",
+    "value" : 40.4,
+    "fan" : "HIGH",
+    "pwm" : 100,
+    "level" : "CRITICAL"
+  }, {
+    "time" : "2026-05-25T09:41:05.747990200Z",
+    "value" : 40.5,
+    "fan" : "HIGH",
+    "pwm" : 100,
+    "level" : "CRITICAL"
+  }, {
+    "time" : "2026-05-25T09:41:07.779687Z",
+    "value" : 40.5,
+    "fan" : "HIGH",
+    "pwm" : 100,
+    "level" : "CRITICAL"
+  }, {
+    "time" : "2026-05-25T09:41:09.834315300Z",
+    "value" : 40.6,
+    "fan" : "HIGH",
+    "pwm" : 100,
+    "level" : "CRITICAL"
+  }, {
+    "time" : "2026-05-25T09:41:11.852449100Z",
+    "value" : 40.7,
+    "fan" : "HIGH",
+    "pwm" : 100,
+    "level" : "CRITICAL"
+  }, {
+    "time" : "2026-05-25T09:41:13.928108400Z",
+    "value" : 40.7,
+    "fan" : "HIGH",
+    "pwm" : 100,
+    "level" : "CRITICAL"
+  }, {
+    "time" : "2026-05-25T09:41:15.976305600Z",
+    "value" : 40.8,
+    "fan" : "HIGH",
+    "pwm" : 100,
+    "level" : "CRITICAL"
+  }, {
+    "time" : "2026-05-25T09:41:18.024865700Z",
+    "value" : 40.8,
+    "fan" : "HIGH",
+    "pwm" : 100,
+    "level" : "CRITICAL"
+  }, {
+    "time" : "2026-05-25T09:41:20.071431700Z",
+    "value" : 40.9,
+    "fan" : "HIGH",
+    "pwm" : 100,
+    "level" : "CRITICAL"
+  }, {
+    "time" : "2026-05-25T09:41:22.118859900Z",
+    "value" : 40.2,
+    "fan" : "HIGH",
+    "pwm" : 100,
+    "level" : "CRITICAL"
+  }, {
+    "time" : "2026-05-25T09:41:24.170070600Z",
+    "value" : 40.5,
+    "fan" : "HIGH",
+    "pwm" : 100,
+    "level" : "CRITICAL"
+  }, {
+    "time" : "2026-05-25T09:41:26.186668100Z",
+    "value" : 40.6,
+    "fan" : "HIGH",
+    "pwm" : 100,
+    "level" : "CRITICAL"
+  }, {
+    "time" : "2026-05-25T09:41:28.201813Z",
+    "value" : 40.7,
+    "fan" : "HIGH",
+    "pwm" : 100,
+    "level" : "CRITICAL"
+  }, {
+    "time" : "2026-05-25T09:41:30.314605400Z",
+    "value" : 40.9,
+    "fan" : "HIGH",
+    "pwm" : 100,
+    "level" : "CRITICAL"
+  }, {
+    "time" : "2026-05-25T09:41:32.362603200Z",
+    "value" : 40.4,
+    "fan" : "HIGH",
+    "pwm" : 100,
+    "level" : "CRITICAL"
+  }, {
+    "time" : "2026-05-25T09:41:34.381571900Z",
+    "value" : 40.7,
+    "fan" : "HIGH",
+    "pwm" : 100,
+    "level" : "CRITICAL"
+  }, {
+    "time" : "2026-05-25T09:41:36.398727800Z",
+    "value" : 48.9,
+    "fan" : "HIGH",
+    "pwm" : 100,
+    "level" : "CRITICAL"
+  }, {
+    "time" : "2026-05-25T09:41:40.040899800Z",
+    "value" : 26.1,
+    "fan" : "OFF",
+    "pwm" : 0,
+    "level" : "OK"
+  }, {
+    "time" : "2026-05-25T09:41:42.441893300Z",
     "value" : 26.2,
     "fan" : "OFF",
     "pwm" : 0,
     "level" : "OK"
   }, {
-    "time" : "2026-05-24T21:10:09.237142600Z",
-    "value" : 26.4,
+    "time" : "2026-05-25T09:41:44.492923700Z",
+    "value" : 26.0,
     "fan" : "OFF",
     "pwm" : 0,
     "level" : "OK"
   }, {
-    "time" : "2026-05-24T21:10:11.256108300Z",
-    "value" : 26.6,
+    "time" : "2026-05-25T09:41:46.596891800Z",
+    "value" : 25.9,
     "fan" : "OFF",
     "pwm" : 0,
     "level" : "OK"
   }, {
-    "time" : "2026-05-24T21:10:13.266648100Z",
-    "value" : 26.4,
+    "time" : "2026-05-25T09:41:48.691415300Z",
+    "value" : 25.8,
     "fan" : "OFF",
     "pwm" : 0,
     "level" : "OK"
   }, {
-    "time" : "2026-05-24T21:10:15.275338300Z",
-    "value" : 26.7,
+    "time" : "2026-05-25T09:41:50.797840900Z",
+    "value" : 32.5,
+    "fan" : "LOW",
+    "pwm" : 75,
+    "level" : "WARNING"
+  }, {
+    "time" : "2026-05-25T09:41:52.841246600Z",
+    "value" : 32.3,
+    "fan" : "LOW",
+    "pwm" : 72,
+    "level" : "WARNING"
+  }, {
+    "time" : "2026-05-25T09:41:54.857538100Z",
+    "value" : 32.6,
+    "fan" : "LOW",
+    "pwm" : 76,
+    "level" : "WARNING"
+  }, {
+    "time" : "2026-05-25T09:41:56.873563200Z",
+    "value" : 32.8,
+    "fan" : "LOW",
+    "pwm" : 77,
+    "level" : "WARNING"
+  }, {
+    "time" : "2026-05-25T09:41:58.986921Z",
+    "value" : 32.8,
+    "fan" : "LOW",
+    "pwm" : 77,
+    "level" : "WARNING"
+  }, {
+    "time" : "2026-05-25T09:42:01.031876Z",
+    "value" : 32.8,
+    "fan" : "LOW",
+    "pwm" : 77,
+    "level" : "WARNING"
+  }, {
+    "time" : "2026-05-25T09:42:03.229702300Z",
+    "value" : 32.8,
+    "fan" : "LOW",
+    "pwm" : 77,
+    "level" : "WARNING"
+  }, {
+    "time" : "2026-05-25T09:42:05.245754500Z",
+    "value" : 32.6,
+    "fan" : "LOW",
+    "pwm" : 76,
+    "level" : "WARNING"
+  }, {
+    "time" : "2026-05-25T09:42:07.283672300Z",
+    "value" : 32.6,
+    "fan" : "LOW",
+    "pwm" : 76,
+    "level" : "WARNING"
+  }, {
+    "time" : "2026-05-25T09:42:12.139209Z",
+    "value" : 26.1,
     "fan" : "OFF",
     "pwm" : 0,
     "level" : "OK"
+  }, {
+    "time" : "2026-05-25T09:42:09.304205400Z",
+    "value" : 32.4,
+    "fan" : "LOW",
+    "pwm" : 73,
+    "level" : "WARNING"
+  }, {
+    "time" : "2026-05-25T09:42:15.366431300Z",
+    "value" : 26.3,
+    "fan" : "OFF",
+    "pwm" : 0,
+    "level" : "OK"
+  }, {
+    "time" : "2026-05-25T09:42:11.379168Z",
+    "value" : 32.5,
+    "fan" : "LOW",
+    "pwm" : 75,
+    "level" : "WARNING"
+  }, {
+    "time" : "2026-05-25T09:42:17.468170100Z",
+    "value" : 26.5,
+    "fan" : "OFF",
+    "pwm" : 0,
+    "level" : "OK"
+  }, {
+    "time" : "2026-05-25T09:42:13.427059600Z",
+    "value" : 32.6,
+    "fan" : "LOW",
+    "pwm" : 76,
+    "level" : "WARNING"
+  }, {
+    "time" : "2026-05-25T09:42:19.526072Z",
+    "value" : 26.3,
+    "fan" : "OFF",
+    "pwm" : 0,
+    "level" : "OK"
+  }, {
+    "time" : "2026-05-25T09:42:15.473804100Z",
+    "value" : 42.5,
+    "fan" : "HIGH",
+    "pwm" : 100,
+    "level" : "CRITICAL"
+  }, {
+    "time" : "2026-05-25T09:42:21.573589100Z",
+    "value" : 26.5,
+    "fan" : "OFF",
+    "pwm" : 0,
+    "level" : "OK"
+  }, {
+    "time" : "2026-05-25T09:42:17.489370400Z",
+    "value" : 41.7,
+    "fan" : "HIGH",
+    "pwm" : 100,
+    "level" : "CRITICAL"
+  }, {
+    "time" : "2026-05-25T09:42:23.629773800Z",
+    "value" : 33.6,
+    "fan" : "LOW",
+    "pwm" : 80,
+    "level" : "WARNING"
+  }, {
+    "time" : "2026-05-25T09:42:19.569670700Z",
+    "value" : 40.8,
+    "fan" : "HIGH",
+    "pwm" : 100,
+    "level" : "CRITICAL"
+  }, {
+    "time" : "2026-05-25T09:42:25.664445200Z",
+    "value" : 33.8,
+    "fan" : "LOW",
+    "pwm" : 80,
+    "level" : "WARNING"
+  }, {
+    "time" : "2026-05-25T09:42:21.681360800Z",
+    "value" : 40.6,
+    "fan" : "HIGH",
+    "pwm" : 100,
+    "level" : "CRITICAL"
+  }, {
+    "time" : "2026-05-25T09:42:27.695913800Z",
+    "value" : 33.5,
+    "fan" : "LOW",
+    "pwm" : 80,
+    "level" : "WARNING"
+  }, {
+    "time" : "2026-05-25T09:42:23.704268200Z",
+    "value" : 40.8,
+    "fan" : "HIGH",
+    "pwm" : 100,
+    "level" : "CRITICAL"
+  }, {
+    "time" : "2026-05-25T09:42:29.765832600Z",
+    "value" : 33.3,
+    "fan" : "LOW",
+    "pwm" : 80,
+    "level" : "WARNING"
+  }, {
+    "time" : "2026-05-25T09:42:25.818049100Z",
+    "value" : 40.2,
+    "fan" : "HIGH",
+    "pwm" : 100,
+    "level" : "CRITICAL"
+  }, {
+    "time" : "2026-05-25T09:42:27.861442900Z",
+    "value" : 40.3,
+    "fan" : "HIGH",
+    "pwm" : 100,
+    "level" : "CRITICAL"
   } ],
   "gas" : [ {
-    "time" : "2026-05-24T21:10:06.945074500Z",
-    "value" : 312,
+    "time" : "2026-05-25T09:41:03.730360800Z",
+    "value" : 515,
+    "level" : "WARNING"
+  }, {
+    "time" : "2026-05-25T09:41:05.747990200Z",
+    "value" : 520,
+    "level" : "WARNING"
+  }, {
+    "time" : "2026-05-25T09:41:07.779687Z",
+    "value" : 514,
+    "level" : "WARNING"
+  }, {
+    "time" : "2026-05-25T09:41:09.834315300Z",
+    "value" : 510,
+    "level" : "WARNING"
+  }, {
+    "time" : "2026-05-25T09:41:11.852449100Z",
+    "value" : 524,
+    "level" : "WARNING"
+  }, {
+    "time" : "2026-05-25T09:41:13.928108400Z",
+    "value" : 534,
+    "level" : "WARNING"
+  }, {
+    "time" : "2026-05-25T09:41:15.976305600Z",
+    "value" : 549,
+    "level" : "WARNING"
+  }, {
+    "time" : "2026-05-25T09:41:18.024865700Z",
+    "value" : 561,
+    "level" : "WARNING"
+  }, {
+    "time" : "2026-05-25T09:41:20.071431700Z",
+    "value" : 547,
+    "level" : "WARNING"
+  }, {
+    "time" : "2026-05-25T09:41:22.118859900Z",
+    "value" : 551,
+    "level" : "WARNING"
+  }, {
+    "time" : "2026-05-25T09:41:24.170070600Z",
+    "value" : 563,
+    "level" : "WARNING"
+  }, {
+    "time" : "2026-05-25T09:41:26.186668100Z",
+    "value" : 577,
+    "level" : "WARNING"
+  }, {
+    "time" : "2026-05-25T09:41:28.201813Z",
+    "value" : 563,
+    "level" : "WARNING"
+  }, {
+    "time" : "2026-05-25T09:41:30.314605400Z",
+    "value" : 553,
+    "level" : "WARNING"
+  }, {
+    "time" : "2026-05-25T09:41:32.362603200Z",
+    "value" : 566,
+    "level" : "WARNING"
+  }, {
+    "time" : "2026-05-25T09:41:34.381571900Z",
+    "value" : 575,
+    "level" : "WARNING"
+  }, {
+    "time" : "2026-05-25T09:41:36.398727800Z",
+    "value" : 565,
+    "level" : "WARNING"
+  }, {
+    "time" : "2026-05-25T09:41:40.044149800Z",
+    "value" : 289,
     "level" : "OK"
   }, {
-    "time" : "2026-05-24T21:10:09.237142600Z",
+    "time" : "2026-05-25T09:41:42.441893300Z",
+    "value" : 274,
+    "level" : "OK"
+  }, {
+    "time" : "2026-05-25T09:41:44.492923700Z",
+    "value" : 274,
+    "level" : "OK"
+  }, {
+    "time" : "2026-05-25T09:41:46.596891800Z",
+    "value" : 276,
+    "level" : "OK"
+  }, {
+    "time" : "2026-05-25T09:41:48.691415300Z",
+    "value" : 267,
+    "level" : "OK"
+  }, {
+    "time" : "2026-05-25T09:41:50.797840900Z",
+    "value" : 280,
+    "level" : "OK"
+  }, {
+    "time" : "2026-05-25T09:41:52.841246600Z",
+    "value" : 287,
+    "level" : "OK"
+  }, {
+    "time" : "2026-05-25T09:41:54.857538100Z",
+    "value" : 281,
+    "level" : "OK"
+  }, {
+    "time" : "2026-05-25T09:41:56.873563200Z",
+    "value" : 295,
+    "level" : "OK"
+  }, {
+    "time" : "2026-05-25T09:41:58.986921Z",
     "value" : 301,
     "level" : "OK"
   }, {
-    "time" : "2026-05-24T21:10:11.256108300Z",
-    "value" : 310,
+    "time" : "2026-05-25T09:42:01.031876Z",
+    "value" : 314,
     "level" : "OK"
   }, {
-    "time" : "2026-05-24T21:10:13.266648100Z",
-    "value" : 317,
+    "time" : "2026-05-25T09:42:03.229702300Z",
+    "value" : 319,
     "level" : "OK"
   }, {
-    "time" : "2026-05-24T21:10:15.275338300Z",
+    "time" : "2026-05-25T09:42:05.245754500Z",
+    "value" : 644,
+    "level" : "WARNING"
+  }, {
+    "time" : "2026-05-25T09:42:07.283672300Z",
+    "value" : 612,
+    "level" : "WARNING"
+  }, {
+    "time" : "2026-05-25T09:42:12.139209Z",
+    "value" : 307,
+    "level" : "OK"
+  }, {
+    "time" : "2026-05-25T09:42:09.304205400Z",
+    "value" : 600,
+    "level" : "WARNING"
+  }, {
+    "time" : "2026-05-25T09:42:15.366431300Z",
+    "value" : 297,
+    "level" : "OK"
+  }, {
+    "time" : "2026-05-25T09:42:11.379168Z",
+    "value" : 590,
+    "level" : "WARNING"
+  }, {
+    "time" : "2026-05-25T09:42:17.468170100Z",
+    "value" : 303,
+    "level" : "OK"
+  }, {
+    "time" : "2026-05-25T09:42:13.427059600Z",
+    "value" : 582,
+    "level" : "WARNING"
+  }, {
+    "time" : "2026-05-25T09:42:19.526072Z",
+    "value" : 305,
+    "level" : "OK"
+  }, {
+    "time" : "2026-05-25T09:42:15.473804100Z",
+    "value" : 572,
+    "level" : "WARNING"
+  }, {
+    "time" : "2026-05-25T09:42:21.573589100Z",
+    "value" : 299,
+    "level" : "OK"
+  }, {
+    "time" : "2026-05-25T09:42:17.489370400Z",
+    "value" : 573,
+    "level" : "WARNING"
+  }, {
+    "time" : "2026-05-25T09:42:23.629773800Z",
+    "value" : 291,
+    "level" : "OK"
+  }, {
+    "time" : "2026-05-25T09:42:19.569670700Z",
+    "value" : 584,
+    "level" : "WARNING"
+  }, {
+    "time" : "2026-05-25T09:42:25.664445200Z",
+    "value" : 286,
+    "level" : "OK"
+  }, {
+    "time" : "2026-05-25T09:42:21.681360800Z",
+    "value" : 597,
+    "level" : "WARNING"
+  }, {
+    "time" : "2026-05-25T09:42:27.695913800Z",
+    "value" : 297,
+    "level" : "OK"
+  }, {
+    "time" : "2026-05-25T09:42:23.704268200Z",
+    "value" : 584,
+    "level" : "WARNING"
+  }, {
+    "time" : "2026-05-25T09:42:29.765832600Z",
     "value" : 311,
     "level" : "OK"
+  }, {
+    "time" : "2026-05-25T09:42:25.818049100Z",
+    "value" : 590,
+    "level" : "WARNING"
+  }, {
+    "time" : "2026-05-25T09:42:27.861442900Z",
+    "value" : 579,
+    "level" : "WARNING"
   } ],
-  "alerts" : [ ],
+  "alerts" : [ {
+    "type" : "temperature",
+    "level" : "CRITICAL",
+    "message" : "Temperature critical: 40.3°C — Fan HIGH (PWM 100%)",
+    "value" : "40.3°C",
+    "time" : "2026-05-25T09:42:27.861442900Z"
+  }, {
+    "type" : "gas",
+    "level" : "WARNING",
+    "message" : "Gas warning: 579 ppm detected",
+    "value" : "579 ppm",
+    "time" : "2026-05-25T09:42:27.861442900Z"
+  }, {
+    "type" : "temperature",
+    "level" : "CRITICAL",
+    "message" : "Temperature critical: 40.2°C — Fan HIGH (PWM 100%)",
+    "value" : "40.2°C",
+    "time" : "2026-05-25T09:42:25.818049100Z"
+  }, {
+    "type" : "gas",
+    "level" : "WARNING",
+    "message" : "Gas warning: 590 ppm detected",
+    "value" : "590 ppm",
+    "time" : "2026-05-25T09:42:25.818049100Z"
+  }, {
+    "type" : "temperature",
+    "level" : "WARNING",
+    "message" : "Temperature warning: 33.3°C — Fan LOW (PWM 80%)",
+    "value" : "33.3°C",
+    "time" : "2026-05-25T09:42:29.765832600Z"
+  }, {
+    "type" : "temperature",
+    "level" : "CRITICAL",
+    "message" : "Temperature critical: 40.8°C — Fan HIGH (PWM 100%)",
+    "value" : "40.8°C",
+    "time" : "2026-05-25T09:42:23.704268200Z"
+  }, {
+    "type" : "gas",
+    "level" : "WARNING",
+    "message" : "Gas warning: 584 ppm detected",
+    "value" : "584 ppm",
+    "time" : "2026-05-25T09:42:23.704268200Z"
+  }, {
+    "type" : "temperature",
+    "level" : "WARNING",
+    "message" : "Temperature warning: 33.5°C — Fan LOW (PWM 80%)",
+    "value" : "33.5°C",
+    "time" : "2026-05-25T09:42:27.695913800Z"
+  }, {
+    "type" : "temperature",
+    "level" : "CRITICAL",
+    "message" : "Temperature critical: 40.6°C — Fan HIGH (PWM 100%)",
+    "value" : "40.6°C",
+    "time" : "2026-05-25T09:42:21.681360800Z"
+  }, {
+    "type" : "gas",
+    "level" : "WARNING",
+    "message" : "Gas warning: 597 ppm detected",
+    "value" : "597 ppm",
+    "time" : "2026-05-25T09:42:21.681360800Z"
+  }, {
+    "type" : "temperature",
+    "level" : "WARNING",
+    "message" : "Temperature warning: 33.8°C — Fan LOW (PWM 80%)",
+    "value" : "33.8°C",
+    "time" : "2026-05-25T09:42:25.664445200Z"
+  }, {
+    "type" : "temperature",
+    "level" : "CRITICAL",
+    "message" : "Temperature critical: 40.8°C — Fan HIGH (PWM 100%)",
+    "value" : "40.8°C",
+    "time" : "2026-05-25T09:42:19.569670700Z"
+  }, {
+    "type" : "gas",
+    "level" : "WARNING",
+    "message" : "Gas warning: 584 ppm detected",
+    "value" : "584 ppm",
+    "time" : "2026-05-25T09:42:19.569670700Z"
+  }, {
+    "type" : "temperature",
+    "level" : "WARNING",
+    "message" : "Temperature warning: 33.6°C — Fan LOW (PWM 80%)",
+    "value" : "33.6°C",
+    "time" : "2026-05-25T09:42:23.629773800Z"
+  }, {
+    "type" : "temperature",
+    "level" : "CRITICAL",
+    "message" : "Temperature critical: 41.7°C — Fan HIGH (PWM 100%)",
+    "value" : "41.7°C",
+    "time" : "2026-05-25T09:42:17.489370400Z"
+  }, {
+    "type" : "gas",
+    "level" : "WARNING",
+    "message" : "Gas warning: 573 ppm detected",
+    "value" : "573 ppm",
+    "time" : "2026-05-25T09:42:17.489370400Z"
+  }, {
+    "type" : "temperature",
+    "level" : "CRITICAL",
+    "message" : "Temperature critical: 42.5°C — Fan HIGH (PWM 100%)",
+    "value" : "42.5°C",
+    "time" : "2026-05-25T09:42:15.473804100Z"
+  }, {
+    "type" : "gas",
+    "level" : "WARNING",
+    "message" : "Gas warning: 572 ppm detected",
+    "value" : "572 ppm",
+    "time" : "2026-05-25T09:42:15.473804100Z"
+  }, {
+    "type" : "temperature",
+    "level" : "WARNING",
+    "message" : "Temperature warning: 32.6°C — Fan LOW (PWM 76%)",
+    "value" : "32.6°C",
+    "time" : "2026-05-25T09:42:13.427059600Z"
+  }, {
+    "type" : "gas",
+    "level" : "WARNING",
+    "message" : "Gas warning: 582 ppm detected",
+    "value" : "582 ppm",
+    "time" : "2026-05-25T09:42:13.427059600Z"
+  } ],
   "latest_temp" : {
-    "time" : "2026-05-24T21:10:15.275338300Z",
-    "value" : 26.7,
-    "fan" : "OFF",
-    "pwm" : 0,
-    "level" : "OK"
+    "time" : "2026-05-25T09:42:27.861442900Z",
+    "value" : 40.3,
+    "fan" : "HIGH",
+    "pwm" : 100,
+    "level" : "CRITICAL"
   },
   "latest_gas" : {
-    "time" : "2026-05-24T21:10:15.275338300Z",
-    "value" : 311,
-    "level" : "OK"
+    "time" : "2026-05-25T09:42:27.861442900Z",
+    "value" : 579,
+    "level" : "WARNING"
   },
-  "updated_at" : "2026-05-24T21:10:19.419398200Z"
+  "updated_at" : "2026-05-25T09:42:22.234702500Z"
 }

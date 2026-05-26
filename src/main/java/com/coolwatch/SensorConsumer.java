@@ -19,21 +19,14 @@ import java.util.concurrent.locks.*;
 import java.util.logging.*;
 
 /**
- * SensorConsumer
- * ==============
- * Java port of sensor_consumer.py.
- *
  * Subscribes to "sensor-temperature" and "sensor-gas" Kafka topics,
  * persists every reading in SQLite, and writes a JSON snapshot file
- * (data/latest_snapshot.json) every second — exactly as the Python version.
- *
- * Run:
- *   java -cp target/iot-kafka-1.0.0.jar com.coolwatch.SensorConsumer
+
  */
 public class SensorConsumer {
 
-    // ── Config ────────────────────────────────────────────────────────────────
-    private static final String KAFKA_BROKER   = "localhost:9092";
+    //Config
+    private static final String KAFKA_BROKER   = "10.25.130.13:9092";
     private static final String TOPIC_TEMP     = "sensor-temperature";
     private static final String TOPIC_GAS      = "sensor-gas";
     private static final String CONSUMER_GROUP = "cooling-system-group";
@@ -46,7 +39,10 @@ public class SensorConsumer {
     private static final int    GAS_CRITICAL  = 700;
     private static final int    MAX_HISTORY   = 50;
 
-    // ── Logging ───────────────────────────────────────────────────────────────
+    /*Logging
+    * - Bdlna the java log format into smtg sleek
+    * - Added a handler to clean up duplicate outputs
+    */ 
     private static final Logger log = Logger.getLogger("CONSUMER");
     static {
         System.setProperty("java.util.logging.SimpleFormatter.format",
@@ -57,7 +53,11 @@ public class SensorConsumer {
         log.addHandler(ch);
     }
 
-    // ── In-memory state (mirrors Python _state dict) ──────────────────────────
+    /* In-memory state
+     * - Maintains recent history for charts and latest values
+     * - Protected by a read-write lock to allow concurrent snapshot reads
+     *   while processing incoming messages
+    */
     private final ReadWriteLock stateLock = new ReentrantReadWriteLock();
     private final LinkedList<Map<String, Object>> tempHistory  = new LinkedList<>();
     private final LinkedList<Map<String, Object>> gasHistory   = new LinkedList<>();
@@ -67,10 +67,7 @@ public class SensorConsumer {
 
     private final ObjectMapper mapper = new ObjectMapper();
 
-    // ═════════════════════════════════════════════════════════════════════════
     // Entry point
-    // ═════════════════════════════════════════════════════════════════════════
-
     public static void main(String[] args) {
         new SensorConsumer().run();
     }
@@ -85,7 +82,7 @@ public class SensorConsumer {
         // Init SQLite
         Connection db = connectDb();
 
-        // Start background snapshot writer (mirrors snapshot_writer thread)
+        // Start background snapshot writer
         ScheduledExecutorService scheduler = Executors.newSingleThreadScheduledExecutor();
         scheduler.scheduleAtFixedRate(this::writeSnapshot, 1, 1, TimeUnit.SECONDS);
         log.info("Snapshot writer started → " + SNAPSHOT_PATH);
@@ -125,10 +122,8 @@ public class SensorConsumer {
         }
     }
 
-    // ═════════════════════════════════════════════════════════════════════════
-    // Processing logic  (mirrors process_temperature / process_gas)
-    // ═════════════════════════════════════════════════════════════════════════
-
+    
+    // Processing logic
     private void processTemperature(Map<String, Object> msg, Connection db) {
         double temp  = ((Number) msg.get("temperature")).doubleValue();
         String level = (String) msg.get("alert_level");
@@ -174,10 +169,11 @@ public class SensorConsumer {
                     String.format("Temp %s: %.1f°C", level, temp),
                     temp + "°C");
             log.warning(String.format(
-                "ALERT [%s] Temperature = %.1f°C | Fan = %s (%d%%)",
-                level, temp, fan, pwm));
+                "[%s] ALERT [%s] Temperature = %.1f°C | Fan = %s (%d%%)",
+                msg.get("sensor_id"), level, temp, fan, pwm));
         } else {
-            log.info(String.format("Temp = %.1f°C | Fan = %s (%d%%)", temp, fan, pwm));
+            log.info(String.format("[%s] Temp = %.1f°C | Fan = %s (%d%%)",
+            msg.get("sensor_id"), temp, fan, pwm));
         }
     }
 
@@ -220,20 +216,20 @@ public class SensorConsumer {
             storeAlert(db, "gas", level,
                     String.format("Gas %s: %d ppm", level, ppm),
                     ppm + " ppm");
-            log.warning(String.format("ALERT [%s] Gas = %d ppm", level, ppm));
+        log.warning(String.format("[%s] ALERT [%s] Gas = %d ppm",
+         msg.get("sensor_id"), level, ppm));
         } else {
-            log.info(String.format("Gas = %d ppm", ppm));
-        }
+            log.info(String.format("[%s] Gas = %d ppm",
+            msg.get("sensor_id"), ppm));
+        }    
     }
 
     private boolean isAlert(String level) {
         return "WARNING".equals(level) || "CRITICAL".equals(level);
     }
 
-    // ═════════════════════════════════════════════════════════════════════════
     // Snapshot writer  (mirrors snapshot_writer() thread)
-    // ═════════════════════════════════════════════════════════════════════════
-
+    
     private void writeSnapshot() {
         try {
             Map<String, Object> snap = new LinkedHashMap<>();
@@ -256,9 +252,7 @@ public class SensorConsumer {
         }
     }
 
-    // ═════════════════════════════════════════════════════════════════════════
-    // SQLite helpers  (mirrors init_db / store_* functions)
-    // ═════════════════════════════════════════════════════════════════════════
+    // SQLite helpers
 
     private Connection connectDb() {
         try {
@@ -361,26 +355,24 @@ public class SensorConsumer {
         }
     }
 
-    // ═════════════════════════════════════════════════════════════════════════
-    // Kafka connection  (with retry loop — mirrors connect_consumer())
-    // ═════════════════════════════════════════════════════════════════════════
+    // Kafka connection
 
     private KafkaConsumer<String, String> connectConsumer() {
         while (true) {
             try {
                 Properties props = new Properties();
                 props.put(ConsumerConfig.BOOTSTRAP_SERVERS_CONFIG,
-                          KAFKA_BROKER);
+                          KAFKA_BROKER); // host IP and port where Kafka is running
                 props.put(ConsumerConfig.GROUP_ID_CONFIG,
-                          CONSUMER_GROUP);
+                          CONSUMER_GROUP); // unique ID for this consumer group
                 props.put(ConsumerConfig.AUTO_OFFSET_RESET_CONFIG,
-                          "latest");
+                          "latest");  // reads only new messages
                 props.put(ConsumerConfig.ENABLE_AUTO_COMMIT_CONFIG,
-                          "true");
+                          "true"); // automatically commit its read
                 props.put(ConsumerConfig.KEY_DESERIALIZER_CLASS_CONFIG,
-                          StringDeserializer.class.getName());
+                          StringDeserializer.class.getName()); // serialization since it transmits raw binary
                 props.put(ConsumerConfig.VALUE_DESERIALIZER_CLASS_CONFIG,
-                          StringDeserializer.class.getName());
+                          StringDeserializer.class.getName()); //deserialization to readable format
 
                 KafkaConsumer<String, String> c = new KafkaConsumer<>(props);
                 c.subscribe(List.of(TOPIC_TEMP, TOPIC_GAS));

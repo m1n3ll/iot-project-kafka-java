@@ -12,37 +12,30 @@ import java.util.logging.*;
 
 /**
  * SensorProducer
- * ==============
- * Java port of sensor_producer.py.
- *
  * Simulates an ESP32 with a DHT11 (temperature) and MQ-2 (gas) sensor.
  * Publishes one JSON message per sensor every 2 seconds to Kafka.
  *
  * Topics produced:
  *   • sensor-temperature
  *   • sensor-gas
- *
- * Run:
- *   mvn package -q
- *   java -cp target/iot-kafka-1.0.0.jar com.coolwatch.SensorProducer
  */
 public class SensorProducer {
 
-    // ── Config ────────────────────────────────────────────────────────────────
+    // Config
     private static final String  KAFKA_BROKER      = "localhost:9092";
     private static final String  TOPIC_TEMP        = "sensor-temperature";
     private static final String  TOPIC_GAS         = "sensor-gas";
     private static final String  SENSOR_ID         = "ESP32-S1";
     private static final long    PUBLISH_INTERVAL  = 2_000;   // ms
 
-    // Simulation parameters (mirrors Python constants)
+    // Simulation parameters
     private static final double  BASE_TEMP    = 26.0;
     private static final int     BASE_GAS     = 300;
     private static final double  TEMP_DRIFT   = 0.3;
     private static final int     GAS_DRIFT    = 15;
     private static final double  SPIKE_CHANCE = 0.04;
 
-    // ── Logging ───────────────────────────────────────────────────────────────
+    // Logging
     private static final Logger log = Logger.getLogger("PRODUCER");
     static {
         System.setProperty("java.util.logging.SimpleFormatter.format",
@@ -53,16 +46,14 @@ public class SensorProducer {
         log.addHandler(ch);
     }
 
-    // ── State ─────────────────────────────────────────────────────────────────
+    // State
     private final Random         rng    = new Random();
     private final ObjectMapper   mapper = new ObjectMapper();
     private double               currentTemp = BASE_TEMP;
     private int                  currentGas  = BASE_GAS;
     private double               t           = 0.0;
 
-    // ═════════════════════════════════════════════════════════════════════════
     // Entry point
-    // ═════════════════════════════════════════════════════════════════════════
 
     public static void main(String[] args) {
         new SensorProducer().run();
@@ -110,9 +101,7 @@ public class SensorProducer {
         }
     }
 
-    // ═════════════════════════════════════════════════════════════════════════
-    // Kafka connection (with retry loop — mirrors connect_producer())
-    // ═════════════════════════════════════════════════════════════════════════
+    // Kafka connection
 
     private KafkaProducer<String, String> connectProducer() {
         while (true) {
@@ -138,12 +127,9 @@ public class SensorProducer {
         }
     }
 
-    // ═════════════════════════════════════════════════════════════════════════
-    // Sensor simulation  (direct port of Python functions)
-    // ═════════════════════════════════════════════════════════════════════════
+    // Sensor simulation 
 
-    /**
-     * Mirrors simulate_temperature():
+    /*
      * slow sine-wave oscillation + random noise + occasional heat spike.
      */
     double simulateTemperature(double t, double current) {
@@ -161,8 +147,7 @@ public class SensorProducer {
         return Math.round(Math.max(18.0, Math.min(55.0, next)) * 10.0) / 10.0;
     }
 
-    /**
-     * Mirrors simulate_gas():
+    /*
      * random noise + occasional smoke spike, drift back to baseline.
      */
     int simulateGas(int current) {
@@ -179,7 +164,6 @@ public class SensorProducer {
     }
 
     /**
-     * Mirrors determine_fan_status():
      * OFF < 30°C | LOW 30–35°C | HIGH > 35°C
      */
     Map<String, Object> determineFanStatus(double temp) {
@@ -194,10 +178,9 @@ public class SensorProducer {
         }
     }
 
-    // ═════════════════════════════════════════════════════════════════════════
-    // Message builders  (mirror build_temp_message / build_gas_message)
-    // ═════════════════════════════════════════════════════════════════════════
 
+    // Message builders 
+    
     Map<String, Object> buildTempMessage(double temp, Map<String, Object> fan) {
         String level = temp > 40.0 ? "CRITICAL" : (temp > 30.0 ? "WARNING" : "OK");
         Map<String, Object> msg = new LinkedHashMap<>();
@@ -225,7 +208,7 @@ public class SensorProducer {
         return msg;
     }
 
-    // ── Helper ────────────────────────────────────────────────────────────────
+    // Helper
 
     private String toJson(Object obj) {
         try {
